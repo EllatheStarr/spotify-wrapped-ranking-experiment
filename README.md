@@ -2,7 +2,7 @@
 
 How can we find the listening-time threshold for the top 1% of an artist's listeners without sorting the entire audience?
 
-This project accompanies my Substack article, *How Spotify Knows You're in the Top 1% of an Artist's Listeners*. It explores possible solutions using synthetic data, not Spotify's actual ranking algorithm or listener records.
+This project accompanies my Substack article, [How Spotify Knows You're in the Top 1% of an Artist's Listeners](https://emmanuellauwudia.substack.com/p/how-spotify-knows-youre-in-the-top). It explores possible solutions using synthetic data, not Spotify's actual ranking algorithm or listener records.. It explores possible solutions using synthetic data, not Spotify's actual ranking algorithm or listener records.
 
 ## Experiment
 
@@ -55,7 +55,7 @@ The benchmark writes `spotify_percentile_benchmark_results.csv` (a fresh local r
 These are synthetic data and single-machine measurements, not Spotify performance measurements. Artist examples are hypothetical. The benchmark measures finding one threshold, not calculating every listener's rank or end-to-end distributed processing. Results depend on value range, data distribution, implementation, hardware and run order. CPU and RAM were not recorded. Timing and potentially generated samples can vary with environment and library version.
 
 ## Further reading
-
+- [How Spotify Knows You're in the Top 1% of an Artist's Listeners](https://emmanuellauwudia.substack.com/p/how-spotify-knows-youre-in-the-top)
 - [The Tech Behind Spotify Wrapped](https://emmanuellauwudia.substack.com/p/the-tech-behind-spotify-wrapped)
 - [NumPy partition](https://numpy.org/doc/stable/reference/generated/numpy.partition.html)
 - [NumPy bincount](https://numpy.org/doc/stable/reference/generated/numpy.bincount.html)
