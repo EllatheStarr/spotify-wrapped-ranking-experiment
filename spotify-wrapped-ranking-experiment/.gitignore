@@ -1,5 +1,0 @@
-__pycache__/
-*.pyc
-.venv/
-.vscode/
-spotify_percentile_benchmark_results.csv
